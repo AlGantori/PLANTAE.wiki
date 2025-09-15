@@ -17,7 +17,7 @@
 # air layering
 
 ## CLONE a FRUIT TREE the EASY WAY | Air Layering Fruit Trees
-![image](http://i.ytimg.com/vi/NN1Y_giTMeE/sddefault.jpg)
+![image](http://i.ytimg.com/vi/fyISWJrIlWM/sddefault.jpg)
 - https://www.youtube.com/watch?v=fyISWJrIlWM
 
 
